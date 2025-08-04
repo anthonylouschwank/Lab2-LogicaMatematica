@@ -1,0 +1,5 @@
+## Ejecucion
+
+```
+python main.py
+```
